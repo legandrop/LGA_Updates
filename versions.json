@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-02T16:04:25Z",
-  "generatedAt": "2026-12-02T16:04:25Z",
+  "checkedAt": "2026-12-02T17:40:17Z",
+  "generatedAt": "2026-12-02T17:40:17Z",
   "products": {
     "legandrop/LGA_ToolPack-for_Nuke": {
       "tag": "v2.67",
@@ -299,33 +299,18 @@
       ]
     },
     "legandrop/LGA_FileManager_Release": {
-      "tag": "v1.002",
-      "publishedAt": "2026-11-13T02:35:05Z",
+      "tag": "v1.01",
+      "publishedAt": "2026-12-02T17:39:49Z",
       "assets": [
         {
-          "name": "FileManagerS3Client_Setup_v1.002.exe",
-          "digest": "sha256:ef4e189a856af344d04a4e7c8f1b19577cad128a508d5419b7f43dfee9b8f16d",
-          "size": 59045480
-        },
-        {
-          "name": "FileManagerS3_Setup_v1.002.exe",
-          "digest": "sha256:a6ce3ff153646f3195488dd314ab733e48b8271cc2f0db60c3108782cfdc92ed",
-          "size": 59049847
-        },
-        {
-          "name": "LGA_FileManager_S3_Mac_v1.002.dmg",
-          "digest": "sha256:829dd1f1a4c52107d8bf943746e46a7ba98e92da97c7349d64866c60b8191c92",
-          "size": 169045485
-        },
-        {
-          "name": "LGA_FileManager_S3_Mac_v1.002.zip",
-          "digest": "sha256:69ae33fa47eee12e150357e7ce1bf3f2b38faf95c4917e7d0d24e076247f69f0",
-          "size": 189332300
+          "name": "FileManagerS3_Setup_v1.01.exe",
+          "digest": "sha256:78f05870711b85c31f7e94e271bdd93695c4952f4df05eb484f9279c434b6a74",
+          "size": 59069748
         },
         {
           "name": "whats_new.json",
-          "digest": "sha256:66e438f58714d80f2f642d983ad73fd2113e5d1f8752344ba7aa1376ec80b3b2",
-          "size": 11071
+          "digest": "sha256:713bfe0ef83b72a8c1b42e705550679ee0f3038c3dfe61411ec3a5559f97b028",
+          "size": 12479
         }
       ],
       "assetLatest": [
@@ -499,18 +484,18 @@
           "size": 300044004
         },
         {
-          "tag": "v1.003",
-          "publishedAt": "2026-11-08T19:22:33Z",
-          "name": "LGA_MediaTools_Setup_v1.003.exe",
-          "digest": "sha256:8fb5aa2b17667f82774f46e63e927a81d7ba3685f673b26fa599ed7f404fcb9d",
-          "size": 146422012
+          "tag": "v1.01",
+          "publishedAt": "2026-12-02T16:03:55Z",
+          "name": "LGA_MediaTools_Setup_v1.01.exe",
+          "digest": "sha256:509882a9a1daf5a9e14edeccd2a32b086343eee9c37e71d83253b656d5f90c64",
+          "size": 146583230
         },
         {
-          "tag": "v1.003",
-          "publishedAt": "2026-11-08T19:22:33Z",
+          "tag": "v1.01",
+          "publishedAt": "2026-12-02T16:03:55Z",
           "name": "whats_new.json",
-          "digest": "sha256:768af78bffd858b5fa91a6d82d7773ace721a6447555652ab1d55ab2aaa77696",
-          "size": 19304
+          "digest": "sha256:a0167446751813fd8fd919a77bdc2a636ffd31e61a27b5c053b7623da5072853",
+          "size": 22034
         }
       ]
     },
