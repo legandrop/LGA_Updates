@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-02T17:40:17Z",
-  "generatedAt": "2026-12-02T17:40:17Z",
+  "checkedAt": "2026-12-02T17:42:51Z",
+  "generatedAt": "2026-12-02T17:42:51Z",
   "products": {
     "legandrop/LGA_ToolPack-for_Nuke": {
       "tag": "v2.67",
@@ -302,6 +302,11 @@
       "tag": "v1.01",
       "publishedAt": "2026-12-02T17:39:49Z",
       "assets": [
+        {
+          "name": "FileManagerS3Client_Setup_v1.01.exe",
+          "digest": "sha256:e1ed1256f1579529311a14cf5df7d0e7496dffb833569a312d8184735f02ad34",
+          "size": 59069527
+        },
         {
           "name": "FileManagerS3_Setup_v1.01.exe",
           "digest": "sha256:78f05870711b85c31f7e94e271bdd93695c4952f4df05eb484f9279c434b6a74",
