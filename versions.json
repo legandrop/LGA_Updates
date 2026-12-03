@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-02T18:04:18Z",
-  "generatedAt": "2026-12-02T18:04:18Z",
+  "checkedAt": "2026-12-03T00:45:13Z",
+  "generatedAt": "2026-12-03T00:45:13Z",
   "products": {
     "legandrop/LGA_ToolPack-for_Nuke": {
       "tag": "v2.67",
@@ -252,11 +252,11 @@
           "size": 174592213
         },
         {
-          "tag": "v1.031",
-          "publishedAt": "2026-11-24T12:46:13Z",
-          "name": "PipeSync_Client_Setup_v1.031.exe",
-          "digest": "sha256:0d006479b34f532eb6035a6d65c47b453cf4f17ee5ef5db4eb166f724004bfcb",
-          "size": 120989003
+          "tag": "v1.04",
+          "publishedAt": "2026-12-02T17:55:59Z",
+          "name": "PipeSync_Client_Setup_v1.04.exe",
+          "digest": "sha256:9bc825b0b456530b5dccc1024ddc38df62c8e9846f97f09663b2390ef311f9c7",
+          "size": 121457162
         },
         {
           "tag": "v0.999",
@@ -273,18 +273,18 @@
           "size": 280738955
         },
         {
-          "tag": "v1.031",
-          "publishedAt": "2026-11-24T12:46:13Z",
-          "name": "PipeSync_Setup_v1.031.exe",
-          "digest": "sha256:da39c44c263930e1ac478b250b3a8a35fb22439fe75123213cfeee8e65088cb6",
-          "size": 120973261
+          "tag": "v1.04",
+          "publishedAt": "2026-12-02T17:55:59Z",
+          "name": "PipeSync_Setup_v1.04.exe",
+          "digest": "sha256:14b85731c29500cc6be437fc8b1f11928017ca6fe464b17ae3e7b833f5c08377",
+          "size": 121441438
         },
         {
-          "tag": "v1.031",
-          "publishedAt": "2026-11-24T12:46:13Z",
+          "tag": "v1.04",
+          "publishedAt": "2026-12-02T17:55:59Z",
           "name": "whats_new.json",
-          "digest": "sha256:d9b4e842c6f22ead0c2cad264f79b8f08979aa040ecec2b75aed4347e334aba3",
-          "size": 86544
+          "digest": "sha256:cbd7aa3a2db4c7926e9e0dfe158b08eee89ddeb96fdfeb534b607b7f60c316e1",
+          "size": 95488
         }
       ]
     },
@@ -310,11 +310,11 @@
       ],
       "assetLatest": [
         {
-          "tag": "v1.002",
-          "publishedAt": "2026-11-13T02:35:05Z",
-          "name": "FileManagerS3Client_Setup_v1.002.exe",
-          "digest": "sha256:ef4e189a856af344d04a4e7c8f1b19577cad128a508d5419b7f43dfee9b8f16d",
-          "size": 59045480
+          "tag": "v1.01",
+          "publishedAt": "2026-12-02T17:39:49Z",
+          "name": "FileManagerS3Client_Setup_v1.01.exe",
+          "digest": "sha256:e1ed1256f1579529311a14cf5df7d0e7496dffb833569a312d8184735f02ad34",
+          "size": 59069527
         },
         {
           "tag": "v0.902",
@@ -331,11 +331,11 @@
           "size": 270275920
         },
         {
-          "tag": "v1.002",
-          "publishedAt": "2026-11-13T02:35:05Z",
-          "name": "FileManagerS3_Setup_v1.002.exe",
-          "digest": "sha256:a6ce3ff153646f3195488dd314ab733e48b8271cc2f0db60c3108782cfdc92ed",
-          "size": 59049847
+          "tag": "v1.01",
+          "publishedAt": "2026-12-02T17:39:49Z",
+          "name": "FileManagerS3_Setup_v1.01.exe",
+          "digest": "sha256:78f05870711b85c31f7e94e271bdd93695c4952f4df05eb484f9279c434b6a74",
+          "size": 59069748
         },
         {
           "tag": "v0.902",
@@ -387,11 +387,11 @@
           "size": 189332300
         },
         {
-          "tag": "v1.002",
-          "publishedAt": "2026-11-13T02:35:05Z",
+          "tag": "v1.01",
+          "publishedAt": "2026-12-02T17:39:49Z",
           "name": "whats_new.json",
-          "digest": "sha256:66e438f58714d80f2f642d983ad73fd2113e5d1f8752344ba7aa1376ec80b3b2",
-          "size": 11071
+          "digest": "sha256:713bfe0ef83b72a8c1b42e705550679ee0f3038c3dfe61411ec3a5559f97b028",
+          "size": 12479
         }
       ]
     },
@@ -495,18 +495,18 @@
       ]
     },
     "legandrop/LGA_FrameRev_Release": {
-      "tag": "v1.18",
-      "publishedAt": "2026-11-20T19:30:18Z",
+      "tag": "v1.19",
+      "publishedAt": "2026-12-03T00:44:45Z",
       "assets": [
         {
-          "name": "LGA_FrameRev_Setup_v1.18.exe",
-          "digest": "sha256:ab4574b40b77394526013c21c2ae1df6009ceff49d5ad29d129603a6d604f331",
-          "size": 20132897
+          "name": "LGA_FrameRev_Setup_v1.19.exe",
+          "digest": "sha256:ad982088063f39f3d45731fa5f701ebe2054d250af233d5b89f81bc62a2d8f97",
+          "size": 20142487
         },
         {
           "name": "whats_new.json",
-          "digest": "sha256:68a94f772ea762b08ad2796f3dbfa1b5dfdc40d8ee17ae8fa626218f4248bb62",
-          "size": 8326
+          "digest": "sha256:935fdd51f9138b837b42d1c2a2afc7e52d6a9f0f2f64ee9e3f708add9866f59d",
+          "size": 9284
         }
       ],
       "assetLatest": [
@@ -525,18 +525,18 @@
           "size": 45397189
         },
         {
-          "tag": "v1.18",
-          "publishedAt": "2026-11-20T19:30:18Z",
-          "name": "LGA_FrameRev_Setup_v1.18.exe",
-          "digest": "sha256:ab4574b40b77394526013c21c2ae1df6009ceff49d5ad29d129603a6d604f331",
-          "size": 20132897
+          "tag": "v1.19",
+          "publishedAt": "2026-12-03T00:44:45Z",
+          "name": "LGA_FrameRev_Setup_v1.19.exe",
+          "digest": "sha256:ad982088063f39f3d45731fa5f701ebe2054d250af233d5b89f81bc62a2d8f97",
+          "size": 20142487
         },
         {
-          "tag": "v1.18",
-          "publishedAt": "2026-11-20T19:30:18Z",
+          "tag": "v1.19",
+          "publishedAt": "2026-12-03T00:44:45Z",
           "name": "whats_new.json",
-          "digest": "sha256:68a94f772ea762b08ad2796f3dbfa1b5dfdc40d8ee17ae8fa626218f4248bb62",
-          "size": 8326
+          "digest": "sha256:935fdd51f9138b837b42d1c2a2afc7e52d6a9f0f2f64ee9e3f708add9866f59d",
+          "size": 9284
         }
       ]
     },
