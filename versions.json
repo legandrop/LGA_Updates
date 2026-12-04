@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-03T00:45:13Z",
-  "generatedAt": "2026-12-03T00:45:13Z",
+  "checkedAt": "2026-12-04T08:32:13Z",
+  "generatedAt": "2026-12-04T08:32:13Z",
   "products": {
     "legandrop/LGA_ToolPack-for_Nuke": {
       "tag": "v2.67",
@@ -495,18 +495,18 @@
       ]
     },
     "legandrop/LGA_FrameRev_Release": {
-      "tag": "v1.19",
-      "publishedAt": "2026-12-03T00:44:45Z",
+      "tag": "v1.20",
+      "publishedAt": "2026-12-04T08:31:44Z",
       "assets": [
         {
-          "name": "LGA_FrameRev_Setup_v1.19.exe",
-          "digest": "sha256:ad982088063f39f3d45731fa5f701ebe2054d250af233d5b89f81bc62a2d8f97",
-          "size": 20142487
+          "name": "LGA_FrameRev_Setup_v1.20.exe",
+          "digest": "sha256:ca9c88bfd704fe8ac27f8a63e7914ba7a786704ee67220d4611976c85503bdbc",
+          "size": 20176333
         },
         {
           "name": "whats_new.json",
-          "digest": "sha256:935fdd51f9138b837b42d1c2a2afc7e52d6a9f0f2f64ee9e3f708add9866f59d",
-          "size": 9284
+          "digest": "sha256:d8f1cf510f50d011611891ad38a66ab50d4baad23d4da3382064a4426d8889b0",
+          "size": 9859
         }
       ],
       "assetLatest": [
@@ -525,18 +525,18 @@
           "size": 45397189
         },
         {
-          "tag": "v1.19",
-          "publishedAt": "2026-12-03T00:44:45Z",
-          "name": "LGA_FrameRev_Setup_v1.19.exe",
-          "digest": "sha256:ad982088063f39f3d45731fa5f701ebe2054d250af233d5b89f81bc62a2d8f97",
-          "size": 20142487
+          "tag": "v1.20",
+          "publishedAt": "2026-12-04T08:31:44Z",
+          "name": "LGA_FrameRev_Setup_v1.20.exe",
+          "digest": "sha256:ca9c88bfd704fe8ac27f8a63e7914ba7a786704ee67220d4611976c85503bdbc",
+          "size": 20176333
         },
         {
-          "tag": "v1.19",
-          "publishedAt": "2026-12-03T00:44:45Z",
+          "tag": "v1.20",
+          "publishedAt": "2026-12-04T08:31:44Z",
           "name": "whats_new.json",
-          "digest": "sha256:935fdd51f9138b837b42d1c2a2afc7e52d6a9f0f2f64ee9e3f708add9866f59d",
-          "size": 9284
+          "digest": "sha256:d8f1cf510f50d011611891ad38a66ab50d4baad23d4da3382064a4426d8889b0",
+          "size": 9859
         }
       ]
     },
