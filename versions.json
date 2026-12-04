@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-04T08:32:13Z",
-  "generatedAt": "2026-12-04T08:32:13Z",
+  "checkedAt": "2026-12-04T08:59:27Z",
+  "generatedAt": "2026-12-04T08:59:27Z",
   "products": {
     "legandrop/LGA_ToolPack-for_Nuke": {
       "tag": "v2.67",
@@ -499,9 +499,19 @@
       "publishedAt": "2026-12-04T08:31:44Z",
       "assets": [
         {
+          "name": "LGA_FrameRev_Mac_v1.20.zip",
+          "digest": "sha256:89907de4d95a90cd9e2a84f0ec157264970cc825e2e646ab4ee799aacd203f53",
+          "size": 45702950
+        },
+        {
           "name": "LGA_FrameRev_Setup_v1.20.exe",
           "digest": "sha256:ca9c88bfd704fe8ac27f8a63e7914ba7a786704ee67220d4611976c85503bdbc",
           "size": 20176333
+        },
+        {
+          "name": "LGA_FrameRev_v1.20.dmg",
+          "digest": "sha256:e8f91c21ef9622540c2cc71476e58ffac7f5a529f1ef33dbafa8e62be06eb179",
+          "size": 42944927
         },
         {
           "name": "whats_new.json",
@@ -518,11 +528,11 @@
           "size": 42626082
         },
         {
-          "tag": "v0.274",
-          "publishedAt": "2026-10-04T21:25:41Z",
-          "name": "LGA_FrameRev_Mac_v0.274.zip",
-          "digest": "sha256:8d37e0ab8dc81f771b82e0a846d1796c511f7dbe7025990af122f7ac6f619c73",
-          "size": 45397189
+          "tag": "v1.20",
+          "publishedAt": "2026-12-04T08:31:44Z",
+          "name": "LGA_FrameRev_Mac_v1.20.zip",
+          "digest": "sha256:89907de4d95a90cd9e2a84f0ec157264970cc825e2e646ab4ee799aacd203f53",
+          "size": 45702950
         },
         {
           "tag": "v1.20",
@@ -530,6 +540,13 @@
           "name": "LGA_FrameRev_Setup_v1.20.exe",
           "digest": "sha256:ca9c88bfd704fe8ac27f8a63e7914ba7a786704ee67220d4611976c85503bdbc",
           "size": 20176333
+        },
+        {
+          "tag": "v1.20",
+          "publishedAt": "2026-12-04T08:31:44Z",
+          "name": "LGA_FrameRev_v1.20.dmg",
+          "digest": "sha256:e8f91c21ef9622540c2cc71476e58ffac7f5a529f1ef33dbafa8e62be06eb179",
+          "size": 42944927
         },
         {
           "tag": "v1.20",
