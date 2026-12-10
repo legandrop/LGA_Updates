@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-10T11:12:42Z",
-  "generatedAt": "2026-12-10T11:12:42Z",
+  "checkedAt": "2026-12-10T11:22:21Z",
+  "generatedAt": "2026-12-10T11:22:21Z",
   "products": {
     "legandrop/LGA_ToolPack-for_Nuke": {
       "tag": "v2.67",
@@ -214,6 +214,11 @@
       "publishedAt": "2026-12-10T11:12:12Z",
       "assets": [
         {
+          "name": "PipeSync_Client_Setup_v1.05.exe",
+          "digest": "sha256:304911753a9f5c1358d91d9711da40e032599fcb5ac0bc19e2d6e2035892f57d",
+          "size": 121522083
+        },
+        {
           "name": "PipeSync_Setup_v1.05.exe",
           "digest": "sha256:5e44a3697fe63d035d7db2f8debb288b762a44bcbfd6c8d01b66c7116e7b7add",
           "size": 121506332
@@ -247,11 +252,11 @@
           "size": 174592213
         },
         {
-          "tag": "v1.04",
-          "publishedAt": "2026-12-02T17:55:59Z",
-          "name": "PipeSync_Client_Setup_v1.04.exe",
-          "digest": "sha256:9bc825b0b456530b5dccc1024ddc38df62c8e9846f97f09663b2390ef311f9c7",
-          "size": 121457162
+          "tag": "v1.05",
+          "publishedAt": "2026-12-10T11:12:12Z",
+          "name": "PipeSync_Client_Setup_v1.05.exe",
+          "digest": "sha256:304911753a9f5c1358d91d9711da40e032599fcb5ac0bc19e2d6e2035892f57d",
+          "size": 121522083
         },
         {
           "tag": "v0.999",
