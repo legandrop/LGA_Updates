@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-14T13:31:11Z",
-  "generatedAt": "2026-12-14T13:31:11Z",
+  "checkedAt": "2026-12-14T15:47:02Z",
+  "generatedAt": "2026-12-14T15:47:02Z",
   "products": {
     "legandrop/LGA_ToolPack-for_Nuke": {
       "tag": "v2.67",
@@ -214,6 +214,16 @@
       "publishedAt": "2026-12-14T12:55:36Z",
       "assets": [
         {
+          "name": "LGA_PipeSync_Mac_v1.06.zip",
+          "digest": "sha256:44797005c71ad76bb96086c1ab13bf43514eb3aca6ecdad1db0a80f5a3676e31",
+          "size": 195670698
+        },
+        {
+          "name": "LGA_PipeSync_v1.06.dmg",
+          "digest": "sha256:19381e4899e94a51fce5ae3f28bf8ba169d30fd9963aa3cd13f34bbded795021",
+          "size": 175421982
+        },
+        {
           "name": "PipeSync_Setup_v1.06.exe",
           "digest": "sha256:bc18bf98cb924ab129fa3805c0308f135c9b47edb59f55d0ef223e66bc9bb4ca",
           "size": 121642068
@@ -233,18 +243,18 @@
           "size": 173567795
         },
         {
-          "tag": "v1.031",
-          "publishedAt": "2026-11-24T12:46:13Z",
-          "name": "LGA_PipeSync_Mac_v1.031.zip",
-          "digest": "sha256:0116c4566d24607cd8a520466a3371f9575696af5fc36991f645b383d68e90a2",
-          "size": 194758432
+          "tag": "v1.06",
+          "publishedAt": "2026-12-14T12:55:36Z",
+          "name": "LGA_PipeSync_Mac_v1.06.zip",
+          "digest": "sha256:44797005c71ad76bb96086c1ab13bf43514eb3aca6ecdad1db0a80f5a3676e31",
+          "size": 195670698
         },
         {
-          "tag": "v1.031",
-          "publishedAt": "2026-11-24T12:46:13Z",
-          "name": "LGA_PipeSync_v1.031.dmg",
-          "digest": "sha256:2a6593ead286dc19dd204478e039768cc47d4102f68c82cf8b9ace36b8c21da0",
-          "size": 174592213
+          "tag": "v1.06",
+          "publishedAt": "2026-12-14T12:55:36Z",
+          "name": "LGA_PipeSync_v1.06.dmg",
+          "digest": "sha256:19381e4899e94a51fce5ae3f28bf8ba169d30fd9963aa3cd13f34bbded795021",
+          "size": 175421982
         },
         {
           "tag": "v1.05",
