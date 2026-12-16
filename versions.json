@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-16T02:00:27Z",
-  "generatedAt": "2026-12-14T15:47:02Z",
+  "checkedAt": "2026-12-16T12:12:31Z",
+  "generatedAt": "2026-12-16T12:12:31Z",
   "products": {
     "legandrop/LGA_ToolPack-for_Nuke": {
       "tag": "v2.67",
@@ -210,28 +210,23 @@
       "notesMissing": true
     },
     "legandrop/LGA_PipeSync_Release": {
-      "tag": "v1.06",
-      "publishedAt": "2026-12-14T12:55:36Z",
+      "tag": "v1.07",
+      "publishedAt": "2026-12-16T12:11:57Z",
       "assets": [
         {
-          "name": "LGA_PipeSync_Mac_v1.06.zip",
-          "digest": "sha256:44797005c71ad76bb96086c1ab13bf43514eb3aca6ecdad1db0a80f5a3676e31",
-          "size": 195670698
+          "name": "LGA_PipeSync_Mac_v1.07.zip",
+          "digest": "sha256:1b813cbfcef9b1cc5532b8fa50e5c72c74201db248a894f5c168b5cd1ab08908",
+          "size": 196054929
         },
         {
-          "name": "LGA_PipeSync_v1.06.dmg",
-          "digest": "sha256:19381e4899e94a51fce5ae3f28bf8ba169d30fd9963aa3cd13f34bbded795021",
-          "size": 175421982
-        },
-        {
-          "name": "PipeSync_Setup_v1.06.exe",
-          "digest": "sha256:bc18bf98cb924ab129fa3805c0308f135c9b47edb59f55d0ef223e66bc9bb4ca",
-          "size": 121642068
+          "name": "LGA_PipeSync_v1.07.dmg",
+          "digest": "sha256:21a30f8b45c1798d650b283c933d5548695915bc5be5ef267c51d5ff4ac7e802",
+          "size": 175508289
         },
         {
           "name": "whats_new.json",
-          "digest": "sha256:98397fc2ea68b41f3fc24684bc3be69ed1d1f586f319a52ec24e969757226422",
-          "size": 100659
+          "digest": "sha256:d693de0a814ecbd1913a3fb326a89d3402f3ae0be1b0ff2280162926b4298c7e",
+          "size": 104738
         }
       ],
       "assetLatest": [
@@ -243,18 +238,18 @@
           "size": 173567795
         },
         {
-          "tag": "v1.06",
-          "publishedAt": "2026-12-14T12:55:36Z",
-          "name": "LGA_PipeSync_Mac_v1.06.zip",
-          "digest": "sha256:44797005c71ad76bb96086c1ab13bf43514eb3aca6ecdad1db0a80f5a3676e31",
-          "size": 195670698
+          "tag": "v1.07",
+          "publishedAt": "2026-12-16T12:11:57Z",
+          "name": "LGA_PipeSync_Mac_v1.07.zip",
+          "digest": "sha256:1b813cbfcef9b1cc5532b8fa50e5c72c74201db248a894f5c168b5cd1ab08908",
+          "size": 196054929
         },
         {
-          "tag": "v1.06",
-          "publishedAt": "2026-12-14T12:55:36Z",
-          "name": "LGA_PipeSync_v1.06.dmg",
-          "digest": "sha256:19381e4899e94a51fce5ae3f28bf8ba169d30fd9963aa3cd13f34bbded795021",
-          "size": 175421982
+          "tag": "v1.07",
+          "publishedAt": "2026-12-16T12:11:57Z",
+          "name": "LGA_PipeSync_v1.07.dmg",
+          "digest": "sha256:21a30f8b45c1798d650b283c933d5548695915bc5be5ef267c51d5ff4ac7e802",
+          "size": 175508289
         },
         {
           "tag": "v1.05",
@@ -285,11 +280,11 @@
           "size": 121642068
         },
         {
-          "tag": "v1.06",
-          "publishedAt": "2026-12-14T12:55:36Z",
+          "tag": "v1.07",
+          "publishedAt": "2026-12-16T12:11:57Z",
           "name": "whats_new.json",
-          "digest": "sha256:98397fc2ea68b41f3fc24684bc3be69ed1d1f586f319a52ec24e969757226422",
-          "size": 100659
+          "digest": "sha256:d693de0a814ecbd1913a3fb326a89d3402f3ae0be1b0ff2280162926b4298c7e",
+          "size": 104738
         }
       ]
     },
