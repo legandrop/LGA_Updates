@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T09:23:21Z",
-  "generatedAt": "2026-12-16T12:12:31Z",
+  "checkedAt": "2026-12-17T13:03:33Z",
+  "generatedAt": "2026-12-17T13:03:33Z",
   "products": {
     "legandrop/LGA_ToolPack-for_Nuke": {
       "tag": "v2.67",
@@ -396,18 +396,23 @@
       ]
     },
     "legandrop/LGA_ShotPlayer_Release": {
-      "tag": "v1.02",
-      "publishedAt": "2026-11-27T13:08:38Z",
+      "tag": "v1.03",
+      "publishedAt": "2026-12-17T13:02:56Z",
       "assets": [
         {
-          "name": "LGA_Shot_Player_Setup_v1.02.exe",
-          "digest": "sha256:7618f1fcff81e5ec6bd5144ee8aa1c3fee341b907136842e8217fbb7426cb3be",
-          "size": 135089700
+          "name": "LGA_Shot_Player_Mac_v1.03.zip",
+          "digest": "sha256:72df502564d7ecee9f47b5e9aa0ed1f8f1b7e77fe4b22e2750fa6f9cfaa0c6b9",
+          "size": 223489373
+        },
+        {
+          "name": "LGA_Shot_Player_v1.03.dmg",
+          "digest": "sha256:77fcd097e4fb51a16403778e583628be08e71cbc678be3d3d597c9d3082c9ace",
+          "size": 196989395
         },
         {
           "name": "whats_new.json",
-          "digest": "sha256:181e64421986a09460eee2d122a8a715536b3245b3c59110ecbdf5a334c63211",
-          "size": 25722
+          "digest": "sha256:8e4688fb38792fa2b656fcc66587f8fe3294ac0233c368cb507d1f23db094eb7",
+          "size": 29914
         }
       ],
       "assetLatest": [
@@ -419,11 +424,11 @@
           "size": 197862825
         },
         {
-          "tag": "v1.01",
-          "publishedAt": "2026-11-22T22:33:48Z",
-          "name": "LGA_Shot_Player_Mac_v1.01.zip",
-          "digest": "sha256:f87aba20436e4ed0df6fb7ffcec2c69f4788641ca2c1e0f857377f4f9b648232",
-          "size": 223290584
+          "tag": "v1.03",
+          "publishedAt": "2026-12-17T13:02:56Z",
+          "name": "LGA_Shot_Player_Mac_v1.03.zip",
+          "digest": "sha256:72df502564d7ecee9f47b5e9aa0ed1f8f1b7e77fe4b22e2750fa6f9cfaa0c6b9",
+          "size": 223489373
         },
         {
           "tag": "v1.02",
@@ -433,18 +438,18 @@
           "size": 135089700
         },
         {
-          "tag": "v1.01",
-          "publishedAt": "2026-11-22T22:33:48Z",
-          "name": "LGA_Shot_Player_v1.01.dmg",
-          "digest": "sha256:2480e4b974c703e43e05783985abb8c31b2635150bfc374d51fd2cd5480a97e4",
-          "size": 196736351
+          "tag": "v1.03",
+          "publishedAt": "2026-12-17T13:02:56Z",
+          "name": "LGA_Shot_Player_v1.03.dmg",
+          "digest": "sha256:77fcd097e4fb51a16403778e583628be08e71cbc678be3d3d597c9d3082c9ace",
+          "size": 196989395
         },
         {
-          "tag": "v1.02",
-          "publishedAt": "2026-11-27T13:08:38Z",
+          "tag": "v1.03",
+          "publishedAt": "2026-12-17T13:02:56Z",
           "name": "whats_new.json",
-          "digest": "sha256:181e64421986a09460eee2d122a8a715536b3245b3c59110ecbdf5a334c63211",
-          "size": 25722
+          "digest": "sha256:8e4688fb38792fa2b656fcc66587f8fe3294ac0233c368cb507d1f23db094eb7",
+          "size": 29914
         }
       ]
     },
