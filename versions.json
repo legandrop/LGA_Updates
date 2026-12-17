@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-17T13:03:33Z",
-  "generatedAt": "2026-12-17T13:03:33Z",
+  "checkedAt": "2026-12-17T13:11:58Z",
+  "generatedAt": "2026-12-17T13:11:58Z",
   "products": {
     "legandrop/LGA_ToolPack-for_Nuke": {
       "tag": "v2.67",
@@ -405,6 +405,11 @@
           "size": 223489373
         },
         {
+          "name": "LGA_Shot_Player_Setup_v1.03.exe",
+          "digest": "sha256:9c4fabede4aa3e81845cf58687a20fada54d8b247293dba6523f7248ab5dff6b",
+          "size": 135182690
+        },
+        {
           "name": "LGA_Shot_Player_v1.03.dmg",
           "digest": "sha256:77fcd097e4fb51a16403778e583628be08e71cbc678be3d3d597c9d3082c9ace",
           "size": 196989395
@@ -431,11 +436,11 @@
           "size": 223489373
         },
         {
-          "tag": "v1.02",
-          "publishedAt": "2026-11-27T13:08:38Z",
-          "name": "LGA_Shot_Player_Setup_v1.02.exe",
-          "digest": "sha256:7618f1fcff81e5ec6bd5144ee8aa1c3fee341b907136842e8217fbb7426cb3be",
-          "size": 135089700
+          "tag": "v1.03",
+          "publishedAt": "2026-12-17T13:02:56Z",
+          "name": "LGA_Shot_Player_Setup_v1.03.exe",
+          "digest": "sha256:9c4fabede4aa3e81845cf58687a20fada54d8b247293dba6523f7248ab5dff6b",
+          "size": 135182690
         },
         {
           "tag": "v1.03",
