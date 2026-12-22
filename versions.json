@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-22T19:06:07Z",
-  "generatedAt": "2026-12-22T19:06:07Z",
+  "checkedAt": "2026-12-22T19:22:54Z",
+  "generatedAt": "2026-12-22T19:22:54Z",
   "products": {
     "legandrop/LGA_ToolPack-for_Nuke": {
       "tag": "v2.67",
@@ -110,23 +110,23 @@
       "notesMissing": true
     },
     "legandrop/LGA_HeiroTools": {
-      "tag": "v4.031",
-      "publishedAt": "2026-12-21T13:26:23Z",
+      "tag": "v4.032",
+      "publishedAt": "2026-12-22T19:22:30Z",
       "assets": [
         {
-          "name": "LGA_HieroTools_v4.031_client.zip",
-          "digest": "sha256:2f41dfaa5b2802c506ba657b9c8fbe804d96a7ce751892cfb501b34cff68158a",
-          "size": 38725955
+          "name": "LGA_HieroTools_v4.032_client.zip",
+          "digest": "sha256:0526146aa7bada61141c533911a0833d73b5ceb7e6a446f31a63243712ebaef3",
+          "size": 38570891
         },
         {
-          "name": "LGA_HieroTools_v4.031_studio.zip",
-          "digest": "sha256:bc3cde2f594d723e865b9154968bfa7d6d2f154e4561513a276350ac1f97a99c",
-          "size": 38725721
+          "name": "LGA_HieroTools_v4.032_studio.zip",
+          "digest": "sha256:ac0f3249f72fc23dcba774ad2e347cbd43fb2554b7ac1f63533baeb358b8e507",
+          "size": 38570657
         },
         {
           "name": "whats_new.json",
-          "digest": "sha256:276316039d3cc5a0cbe1ddaf27f9df0d21916464fe4c0cbe0f9f1398e52c5b51",
-          "size": 37097
+          "digest": "sha256:922591de08efa2da07dc308a6611677e123232b350e8b8d7b1d6c5e963e44d1e",
+          "size": 43612
         }
       ],
       "assetLatest": [
@@ -152,25 +152,25 @@
           "size": 457175747
         },
         {
-          "tag": "v4.031",
-          "publishedAt": "2026-12-21T13:26:23Z",
-          "name": "LGA_HieroTools_v4.031_client.zip",
-          "digest": "sha256:2f41dfaa5b2802c506ba657b9c8fbe804d96a7ce751892cfb501b34cff68158a",
-          "size": 38725955
+          "tag": "v4.032",
+          "publishedAt": "2026-12-22T19:22:30Z",
+          "name": "LGA_HieroTools_v4.032_client.zip",
+          "digest": "sha256:0526146aa7bada61141c533911a0833d73b5ceb7e6a446f31a63243712ebaef3",
+          "size": 38570891
         },
         {
-          "tag": "v4.031",
-          "publishedAt": "2026-12-21T13:26:23Z",
-          "name": "LGA_HieroTools_v4.031_studio.zip",
-          "digest": "sha256:bc3cde2f594d723e865b9154968bfa7d6d2f154e4561513a276350ac1f97a99c",
-          "size": 38725721
+          "tag": "v4.032",
+          "publishedAt": "2026-12-22T19:22:30Z",
+          "name": "LGA_HieroTools_v4.032_studio.zip",
+          "digest": "sha256:ac0f3249f72fc23dcba774ad2e347cbd43fb2554b7ac1f63533baeb358b8e507",
+          "size": 38570657
         },
         {
-          "tag": "v4.031",
-          "publishedAt": "2026-12-21T13:26:23Z",
+          "tag": "v4.032",
+          "publishedAt": "2026-12-22T19:22:30Z",
           "name": "whats_new.json",
-          "digest": "sha256:276316039d3cc5a0cbe1ddaf27f9df0d21916464fe4c0cbe0f9f1398e52c5b51",
-          "size": 37097
+          "digest": "sha256:922591de08efa2da07dc308a6611677e123232b350e8b8d7b1d6c5e963e44d1e",
+          "size": 43612
         }
       ]
     },
@@ -284,23 +284,18 @@
       ]
     },
     "legandrop/LGA_FileManager_Release": {
-      "tag": "v1.01",
-      "publishedAt": "2026-12-02T17:39:49Z",
+      "tag": "v1.02",
+      "publishedAt": "2026-12-22T19:22:20Z",
       "assets": [
         {
-          "name": "FileManagerS3Client_Setup_v1.01.exe",
-          "digest": "sha256:e1ed1256f1579529311a14cf5df7d0e7496dffb833569a312d8184735f02ad34",
-          "size": 59069527
-        },
-        {
-          "name": "FileManagerS3_Setup_v1.01.exe",
-          "digest": "sha256:78f05870711b85c31f7e94e271bdd93695c4952f4df05eb484f9279c434b6a74",
-          "size": 59069748
+          "name": "FileManagerS3_Setup_v1.02.exe",
+          "digest": "sha256:4b270d1d95d910bc47ababc3d4e740a376ddf86b7b7d7fe201fd8807e6d05e7c",
+          "size": 59309611
         },
         {
           "name": "whats_new.json",
-          "digest": "sha256:713bfe0ef83b72a8c1b42e705550679ee0f3038c3dfe61411ec3a5559f97b028",
-          "size": 12479
+          "digest": "sha256:61d1271f781ed7759a215d1de022db803696d7a0b2f96d8164fbb63ceb390139",
+          "size": 17030
         }
       ],
       "assetLatest": [
@@ -326,11 +321,11 @@
           "size": 270275920
         },
         {
-          "tag": "v1.01",
-          "publishedAt": "2026-12-02T17:39:49Z",
-          "name": "FileManagerS3_Setup_v1.01.exe",
-          "digest": "sha256:78f05870711b85c31f7e94e271bdd93695c4952f4df05eb484f9279c434b6a74",
-          "size": 59069748
+          "tag": "v1.02",
+          "publishedAt": "2026-12-22T19:22:20Z",
+          "name": "FileManagerS3_Setup_v1.02.exe",
+          "digest": "sha256:4b270d1d95d910bc47ababc3d4e740a376ddf86b7b7d7fe201fd8807e6d05e7c",
+          "size": 59309611
         },
         {
           "tag": "v0.902",
@@ -382,11 +377,11 @@
           "size": 189332300
         },
         {
-          "tag": "v1.01",
-          "publishedAt": "2026-12-02T17:39:49Z",
+          "tag": "v1.02",
+          "publishedAt": "2026-12-22T19:22:20Z",
           "name": "whats_new.json",
-          "digest": "sha256:713bfe0ef83b72a8c1b42e705550679ee0f3038c3dfe61411ec3a5559f97b028",
-          "size": 12479
+          "digest": "sha256:61d1271f781ed7759a215d1de022db803696d7a0b2f96d8164fbb63ceb390139",
+          "size": 17030
         }
       ]
     },
