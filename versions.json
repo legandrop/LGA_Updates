@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-22T19:22:54Z",
-  "generatedAt": "2026-12-22T19:22:54Z",
+  "checkedAt": "2026-12-22T19:24:10Z",
+  "generatedAt": "2026-12-22T19:24:10Z",
   "products": {
     "legandrop/LGA_ToolPack-for_Nuke": {
       "tag": "v2.67",
@@ -288,6 +288,11 @@
       "publishedAt": "2026-12-22T19:22:20Z",
       "assets": [
         {
+          "name": "FileManagerS3Client_Setup_v1.02.exe",
+          "digest": "sha256:0b42cadb425751b38d60740d1535152418983fc6bbab216e826ac893d8e97d1c",
+          "size": 59309045
+        },
+        {
           "name": "FileManagerS3_Setup_v1.02.exe",
           "digest": "sha256:4b270d1d95d910bc47ababc3d4e740a376ddf86b7b7d7fe201fd8807e6d05e7c",
           "size": 59309611
@@ -300,11 +305,11 @@
       ],
       "assetLatest": [
         {
-          "tag": "v1.01",
-          "publishedAt": "2026-12-02T17:39:49Z",
-          "name": "FileManagerS3Client_Setup_v1.01.exe",
-          "digest": "sha256:e1ed1256f1579529311a14cf5df7d0e7496dffb833569a312d8184735f02ad34",
-          "size": 59069527
+          "tag": "v1.02",
+          "publishedAt": "2026-12-22T19:22:20Z",
+          "name": "FileManagerS3Client_Setup_v1.02.exe",
+          "digest": "sha256:0b42cadb425751b38d60740d1535152418983fc6bbab216e826ac893d8e97d1c",
+          "size": 59309045
         },
         {
           "tag": "v0.902",
