@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-22T16:35:26Z",
-  "generatedAt": "2026-12-22T16:35:26Z",
+  "checkedAt": "2026-12-22T19:06:07Z",
+  "generatedAt": "2026-12-22T19:06:07Z",
   "products": {
     "legandrop/LGA_ToolPack-for_Nuke": {
       "tag": "v2.67",
@@ -391,28 +391,18 @@
       ]
     },
     "legandrop/LGA_ShotPlayer_Release": {
-      "tag": "v1.03",
-      "publishedAt": "2026-12-17T13:02:56Z",
+      "tag": "v1.04",
+      "publishedAt": "2026-12-22T19:05:33Z",
       "assets": [
         {
-          "name": "LGA_Shot_Player_Mac_v1.03.zip",
-          "digest": "sha256:72df502564d7ecee9f47b5e9aa0ed1f8f1b7e77fe4b22e2750fa6f9cfaa0c6b9",
-          "size": 223489373
-        },
-        {
-          "name": "LGA_Shot_Player_Setup_v1.03.exe",
-          "digest": "sha256:9c4fabede4aa3e81845cf58687a20fada54d8b247293dba6523f7248ab5dff6b",
-          "size": 135182690
-        },
-        {
-          "name": "LGA_Shot_Player_v1.03.dmg",
-          "digest": "sha256:77fcd097e4fb51a16403778e583628be08e71cbc678be3d3d597c9d3082c9ace",
-          "size": 196989395
+          "name": "LGA_Shot_Player_Setup_v1.04.exe",
+          "digest": "sha256:ddc3382f03115b5bfaa0f96a947c6b5617e3e41103dffe980ba3936bb3adbaea",
+          "size": 135164858
         },
         {
           "name": "whats_new.json",
-          "digest": "sha256:8e4688fb38792fa2b656fcc66587f8fe3294ac0233c368cb507d1f23db094eb7",
-          "size": 29914
+          "digest": "sha256:99d674e25fdc4da0e8d350cc38d54015607daddffb885a8a6f89fd49740f4c67",
+          "size": 30189
         }
       ],
       "assetLatest": [
@@ -431,11 +421,11 @@
           "size": 223489373
         },
         {
-          "tag": "v1.03",
-          "publishedAt": "2026-12-17T13:02:56Z",
-          "name": "LGA_Shot_Player_Setup_v1.03.exe",
-          "digest": "sha256:9c4fabede4aa3e81845cf58687a20fada54d8b247293dba6523f7248ab5dff6b",
-          "size": 135182690
+          "tag": "v1.04",
+          "publishedAt": "2026-12-22T19:05:33Z",
+          "name": "LGA_Shot_Player_Setup_v1.04.exe",
+          "digest": "sha256:ddc3382f03115b5bfaa0f96a947c6b5617e3e41103dffe980ba3936bb3adbaea",
+          "size": 135164858
         },
         {
           "tag": "v1.03",
@@ -445,11 +435,11 @@
           "size": 196989395
         },
         {
-          "tag": "v1.03",
-          "publishedAt": "2026-12-17T13:02:56Z",
+          "tag": "v1.04",
+          "publishedAt": "2026-12-22T19:05:33Z",
           "name": "whats_new.json",
-          "digest": "sha256:8e4688fb38792fa2b656fcc66587f8fe3294ac0233c368cb507d1f23db094eb7",
-          "size": 29914
+          "digest": "sha256:99d674e25fdc4da0e8d350cc38d54015607daddffb885a8a6f89fd49740f4c67",
+          "size": 30189
         }
       ]
     },
