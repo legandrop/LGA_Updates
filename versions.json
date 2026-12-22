@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-22T19:24:10Z",
-  "generatedAt": "2026-12-22T19:24:10Z",
+  "checkedAt": "2026-12-22T20:16:01Z",
+  "generatedAt": "2026-12-22T20:16:01Z",
   "products": {
     "legandrop/LGA_ToolPack-for_Nuke": {
       "tag": "v2.67",
@@ -395,9 +395,19 @@
       "publishedAt": "2026-12-22T19:05:33Z",
       "assets": [
         {
+          "name": "LGA_Shot_Player_Mac_v1.04.zip",
+          "digest": "sha256:5218f1db20c8aebaf86548c69868659ee006b262f0ed42782e322744bd08f9e4",
+          "size": 223489294
+        },
+        {
           "name": "LGA_Shot_Player_Setup_v1.04.exe",
           "digest": "sha256:ddc3382f03115b5bfaa0f96a947c6b5617e3e41103dffe980ba3936bb3adbaea",
           "size": 135164858
+        },
+        {
+          "name": "LGA_Shot_Player_v1.04.dmg",
+          "digest": "sha256:06c5d8e39d9c7fd82c094a9cd526c45789a7f71c29890dcbe471d8d45f8f89a3",
+          "size": 196988336
         },
         {
           "name": "whats_new.json",
@@ -414,11 +424,11 @@
           "size": 197862825
         },
         {
-          "tag": "v1.03",
-          "publishedAt": "2026-12-17T13:02:56Z",
-          "name": "LGA_Shot_Player_Mac_v1.03.zip",
-          "digest": "sha256:72df502564d7ecee9f47b5e9aa0ed1f8f1b7e77fe4b22e2750fa6f9cfaa0c6b9",
-          "size": 223489373
+          "tag": "v1.04",
+          "publishedAt": "2026-12-22T19:05:33Z",
+          "name": "LGA_Shot_Player_Mac_v1.04.zip",
+          "digest": "sha256:5218f1db20c8aebaf86548c69868659ee006b262f0ed42782e322744bd08f9e4",
+          "size": 223489294
         },
         {
           "tag": "v1.04",
@@ -428,11 +438,11 @@
           "size": 135164858
         },
         {
-          "tag": "v1.03",
-          "publishedAt": "2026-12-17T13:02:56Z",
-          "name": "LGA_Shot_Player_v1.03.dmg",
-          "digest": "sha256:77fcd097e4fb51a16403778e583628be08e71cbc678be3d3d597c9d3082c9ace",
-          "size": 196989395
+          "tag": "v1.04",
+          "publishedAt": "2026-12-22T19:05:33Z",
+          "name": "LGA_Shot_Player_v1.04.dmg",
+          "digest": "sha256:06c5d8e39d9c7fd82c094a9cd526c45789a7f71c29890dcbe471d8d45f8f89a3",
+          "size": 196988336
         },
         {
           "tag": "v1.04",
