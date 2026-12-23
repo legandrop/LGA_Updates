@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-23T21:50:51Z",
-  "generatedAt": "2026-12-23T21:50:51Z",
+  "checkedAt": "2026-12-23T21:54:39Z",
+  "generatedAt": "2026-12-23T21:54:39Z",
   "products": {
     "legandrop/LGA_ToolPack-for_Nuke": {
       "tag": "v2.67",
@@ -298,6 +298,16 @@
           "size": 59314020
         },
         {
+          "name": "LGA_FileManager_S3_Mac_v1.04.zip",
+          "digest": "sha256:8e0448d03be09a4f1264a5a4a0c2118eed428a718b30660927cb67e76686e72d",
+          "size": 181770101
+        },
+        {
+          "name": "LGA_FileManager_S3_v1.04.dmg",
+          "digest": "sha256:865aceb357c29a70edbd5ec131562084d0510155b38db3034c4c570aaa20d466",
+          "size": 163542794
+        },
+        {
           "name": "whats_new.json",
           "digest": "sha256:2932eb914089d499283a51404cd511a947b6b0f9f7c2f0f792584611c71010e6",
           "size": 18781
@@ -375,18 +385,18 @@
           "size": 169045485
         },
         {
-          "tag": "v1.03",
-          "publishedAt": "2026-12-23T03:33:34Z",
-          "name": "LGA_FileManager_S3_Mac_v1.03.zip",
-          "digest": "sha256:e54edfa9b992285b3facf48b3d4c5613bd363fa526af9f42f20d5a356a561657",
-          "size": 181757019
+          "tag": "v1.04",
+          "publishedAt": "2026-12-23T21:24:26Z",
+          "name": "LGA_FileManager_S3_Mac_v1.04.zip",
+          "digest": "sha256:8e0448d03be09a4f1264a5a4a0c2118eed428a718b30660927cb67e76686e72d",
+          "size": 181770101
         },
         {
-          "tag": "v1.03",
-          "publishedAt": "2026-12-23T03:33:34Z",
-          "name": "LGA_FileManager_S3_v1.03.dmg",
-          "digest": "sha256:f01d9d78068b2b318af10849a550d751f7f71793e278573d52e16d8de0a5bd39",
-          "size": 163555627
+          "tag": "v1.04",
+          "publishedAt": "2026-12-23T21:24:26Z",
+          "name": "LGA_FileManager_S3_v1.04.dmg",
+          "digest": "sha256:865aceb357c29a70edbd5ec131562084d0510155b38db3034c4c570aaa20d466",
+          "size": 163542794
         },
         {
           "tag": "v1.04",
