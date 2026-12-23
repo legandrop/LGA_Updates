@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-23T03:41:06Z",
-  "generatedAt": "2026-12-23T03:41:06Z",
+  "checkedAt": "2026-12-23T08:37:58Z",
+  "generatedAt": "2026-12-23T08:37:58Z",
   "products": {
     "legandrop/LGA_ToolPack-for_Nuke": {
       "tag": "v2.67",
@@ -298,6 +298,16 @@
           "size": 56180834
         },
         {
+          "name": "LGA_FileManager_S3_Mac_v1.03.zip",
+          "digest": "sha256:e54edfa9b992285b3facf48b3d4c5613bd363fa526af9f42f20d5a356a561657",
+          "size": 181757019
+        },
+        {
+          "name": "LGA_FileManager_S3_v1.03.dmg",
+          "digest": "sha256:f01d9d78068b2b318af10849a550d751f7f71793e278573d52e16d8de0a5bd39",
+          "size": 163555627
+        },
+        {
           "name": "whats_new.json",
           "digest": "sha256:e287b7c62a5d3afb516760646dc2305a40b5357a102edb437340e90476987236",
           "size": 17820
@@ -375,11 +385,18 @@
           "size": 169045485
         },
         {
-          "tag": "v1.002",
-          "publishedAt": "2026-11-13T02:35:05Z",
-          "name": "LGA_FileManager_S3_Mac_v1.002.zip",
-          "digest": "sha256:69ae33fa47eee12e150357e7ce1bf3f2b38faf95c4917e7d0d24e076247f69f0",
-          "size": 189332300
+          "tag": "v1.03",
+          "publishedAt": "2026-12-23T03:33:34Z",
+          "name": "LGA_FileManager_S3_Mac_v1.03.zip",
+          "digest": "sha256:e54edfa9b992285b3facf48b3d4c5613bd363fa526af9f42f20d5a356a561657",
+          "size": 181757019
+        },
+        {
+          "tag": "v1.03",
+          "publishedAt": "2026-12-23T03:33:34Z",
+          "name": "LGA_FileManager_S3_v1.03.dmg",
+          "digest": "sha256:f01d9d78068b2b318af10849a550d751f7f71793e278573d52e16d8de0a5bd39",
+          "size": 163555627
         },
         {
           "tag": "v1.03",
