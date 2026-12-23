@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-23T21:25:07Z",
-  "generatedAt": "2026-12-23T21:25:07Z",
+  "checkedAt": "2026-12-23T21:50:51Z",
+  "generatedAt": "2026-12-23T21:50:51Z",
   "products": {
     "legandrop/LGA_ToolPack-for_Nuke": {
       "tag": "v2.67",
@@ -210,18 +210,18 @@
       "notesMissing": true
     },
     "legandrop/LGA_PipeSync_Release": {
-      "tag": "v1.08",
-      "publishedAt": "2026-12-22T16:34:46Z",
+      "tag": "v1.09",
+      "publishedAt": "2026-12-23T21:50:08Z",
       "assets": [
         {
-          "name": "PipeSync_Client_Setup_v1.08.exe",
-          "digest": "sha256:e6b5a1feabf389d255787269c05b903974b7cf4fb6ac8ccbba26e2aecbe5d0e3",
-          "size": 120662778
+          "name": "PipeSync_Client_Setup_v1.09.exe",
+          "digest": "sha256:9929abd6d8de474e10146b5a45842693749d081f10698558f4a6b50eca6fa98b",
+          "size": 122730735
         },
         {
           "name": "whats_new.json",
-          "digest": "sha256:f4cba84602969c500ef4f28a0795e71e0529034335d460da4aecd97e69ef0754",
-          "size": 109662
+          "digest": "sha256:693d81404b3c8ea7e3091dc0e21ed2cacba2b3d460432943006a99cfa9862b00",
+          "size": 112786
         }
       ],
       "assetLatest": [
@@ -247,11 +247,11 @@
           "size": 175508289
         },
         {
-          "tag": "v1.08",
-          "publishedAt": "2026-12-22T16:34:46Z",
-          "name": "PipeSync_Client_Setup_v1.08.exe",
-          "digest": "sha256:e6b5a1feabf389d255787269c05b903974b7cf4fb6ac8ccbba26e2aecbe5d0e3",
-          "size": 120662778
+          "tag": "v1.09",
+          "publishedAt": "2026-12-23T21:50:08Z",
+          "name": "PipeSync_Client_Setup_v1.09.exe",
+          "digest": "sha256:9929abd6d8de474e10146b5a45842693749d081f10698558f4a6b50eca6fa98b",
+          "size": 122730735
         },
         {
           "tag": "v0.999",
@@ -275,11 +275,11 @@
           "size": 121642068
         },
         {
-          "tag": "v1.08",
-          "publishedAt": "2026-12-22T16:34:46Z",
+          "tag": "v1.09",
+          "publishedAt": "2026-12-23T21:50:08Z",
           "name": "whats_new.json",
-          "digest": "sha256:f4cba84602969c500ef4f28a0795e71e0529034335d460da4aecd97e69ef0754",
-          "size": 109662
+          "digest": "sha256:693d81404b3c8ea7e3091dc0e21ed2cacba2b3d460432943006a99cfa9862b00",
+          "size": 112786
         }
       ]
     },
