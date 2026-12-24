@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-23T23:05:30Z",
-  "generatedAt": "2026-12-23T23:05:30Z",
+  "checkedAt": "2026-12-24T19:32:58Z",
+  "generatedAt": "2026-12-24T19:32:58Z",
   "products": {
     "legandrop/LGA_ToolPack-for_Nuke": {
       "tag": "v2.67",
@@ -517,28 +517,18 @@
       ]
     },
     "legandrop/LGA_FrameRev_Release": {
-      "tag": "v1.20",
-      "publishedAt": "2026-12-04T08:31:44Z",
+      "tag": "v1.21",
+      "publishedAt": "2026-12-24T19:32:24Z",
       "assets": [
         {
-          "name": "LGA_FrameRev_Mac_v1.20.zip",
-          "digest": "sha256:89907de4d95a90cd9e2a84f0ec157264970cc825e2e646ab4ee799aacd203f53",
-          "size": 45702950
-        },
-        {
-          "name": "LGA_FrameRev_Setup_v1.20.exe",
-          "digest": "sha256:ca9c88bfd704fe8ac27f8a63e7914ba7a786704ee67220d4611976c85503bdbc",
-          "size": 20176333
-        },
-        {
-          "name": "LGA_FrameRev_v1.20.dmg",
-          "digest": "sha256:e8f91c21ef9622540c2cc71476e58ffac7f5a529f1ef33dbafa8e62be06eb179",
-          "size": 42944927
+          "name": "LGA_FrameRev_Setup_v1.21.exe",
+          "digest": "sha256:5171ced8c9018ad4298902732660ffd0a6eb321bb096e1b395ef4c61a62caa6a",
+          "size": 20202131
         },
         {
           "name": "whats_new.json",
-          "digest": "sha256:d8f1cf510f50d011611891ad38a66ab50d4baad23d4da3382064a4426d8889b0",
-          "size": 9859
+          "digest": "sha256:b109740aa6703db1534844661eca1ed94d03e10fecff9adfd7438b379357fbc9",
+          "size": 12026
         }
       ],
       "assetLatest": [
@@ -557,11 +547,11 @@
           "size": 45702950
         },
         {
-          "tag": "v1.20",
-          "publishedAt": "2026-12-04T08:31:44Z",
-          "name": "LGA_FrameRev_Setup_v1.20.exe",
-          "digest": "sha256:ca9c88bfd704fe8ac27f8a63e7914ba7a786704ee67220d4611976c85503bdbc",
-          "size": 20176333
+          "tag": "v1.21",
+          "publishedAt": "2026-12-24T19:32:24Z",
+          "name": "LGA_FrameRev_Setup_v1.21.exe",
+          "digest": "sha256:5171ced8c9018ad4298902732660ffd0a6eb321bb096e1b395ef4c61a62caa6a",
+          "size": 20202131
         },
         {
           "tag": "v1.20",
@@ -571,11 +561,11 @@
           "size": 42944927
         },
         {
-          "tag": "v1.20",
-          "publishedAt": "2026-12-04T08:31:44Z",
+          "tag": "v1.21",
+          "publishedAt": "2026-12-24T19:32:24Z",
           "name": "whats_new.json",
-          "digest": "sha256:d8f1cf510f50d011611891ad38a66ab50d4baad23d4da3382064a4426d8889b0",
-          "size": 9859
+          "digest": "sha256:b109740aa6703db1534844661eca1ed94d03e10fecff9adfd7438b379357fbc9",
+          "size": 12026
         }
       ]
     },
