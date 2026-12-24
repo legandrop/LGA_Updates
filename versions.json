@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-24T19:32:58Z",
-  "generatedAt": "2026-12-24T19:32:58Z",
+  "checkedAt": "2026-12-24T20:41:55Z",
+  "generatedAt": "2026-12-24T20:41:55Z",
   "products": {
     "legandrop/LGA_ToolPack-for_Nuke": {
       "tag": "v2.67",
@@ -521,9 +521,19 @@
       "publishedAt": "2026-12-24T19:32:24Z",
       "assets": [
         {
+          "name": "LGA_FrameRev_Mac_v1.21.zip",
+          "digest": "sha256:9825e079a598e6358832f35ba38a059839e3cbb762412299e390a4bba4e0ce1d",
+          "size": 45752761
+        },
+        {
           "name": "LGA_FrameRev_Setup_v1.21.exe",
           "digest": "sha256:5171ced8c9018ad4298902732660ffd0a6eb321bb096e1b395ef4c61a62caa6a",
           "size": 20202131
+        },
+        {
+          "name": "LGA_FrameRev_v1.21.dmg",
+          "digest": "sha256:eb104a59945be191919f449fa79a57c640d9250945fca5be919c80c1dfa28b93",
+          "size": 42978854
         },
         {
           "name": "whats_new.json",
@@ -540,11 +550,11 @@
           "size": 42626082
         },
         {
-          "tag": "v1.20",
-          "publishedAt": "2026-12-04T08:31:44Z",
-          "name": "LGA_FrameRev_Mac_v1.20.zip",
-          "digest": "sha256:89907de4d95a90cd9e2a84f0ec157264970cc825e2e646ab4ee799aacd203f53",
-          "size": 45702950
+          "tag": "v1.21",
+          "publishedAt": "2026-12-24T19:32:24Z",
+          "name": "LGA_FrameRev_Mac_v1.21.zip",
+          "digest": "sha256:9825e079a598e6358832f35ba38a059839e3cbb762412299e390a4bba4e0ce1d",
+          "size": 45752761
         },
         {
           "tag": "v1.21",
@@ -554,11 +564,11 @@
           "size": 20202131
         },
         {
-          "tag": "v1.20",
-          "publishedAt": "2026-12-04T08:31:44Z",
-          "name": "LGA_FrameRev_v1.20.dmg",
-          "digest": "sha256:e8f91c21ef9622540c2cc71476e58ffac7f5a529f1ef33dbafa8e62be06eb179",
-          "size": 42944927
+          "tag": "v1.21",
+          "publishedAt": "2026-12-24T19:32:24Z",
+          "name": "LGA_FrameRev_v1.21.dmg",
+          "digest": "sha256:eb104a59945be191919f449fa79a57c640d9250945fca5be919c80c1dfa28b93",
+          "size": 42978854
         },
         {
           "tag": "v1.21",
