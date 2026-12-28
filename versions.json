@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-28T14:37:16Z",
-  "generatedAt": "2026-12-28T14:37:16Z",
+  "checkedAt": "2026-12-28T18:37:15Z",
+  "generatedAt": "2026-12-28T18:37:15Z",
   "products": {
     "legandrop/LGA_ToolPack-for_Nuke": {
-      "tag": "v2.67",
-      "publishedAt": "2026-10-08T19:02:30Z",
+      "tag": "v2.68",
+      "publishedAt": "2026-12-28T18:36:50Z",
       "assets": [
         {
-          "name": "LGA_ToolPack_v2.67.zip",
-          "digest": "sha256:8957855904c4cc8d5e5420fecd2fd9783603b48ff752cefdda66a736f611f328",
-          "size": 5698325
+          "name": "LGA_ToolPack_v2.68.zip",
+          "digest": "sha256:5ef7d924c5917323a7c934ac4e2d9b8b2fd1d3d8443be6f0ce035212f6d794b7",
+          "size": 5735453
         },
         {
           "name": "whats_new.json",
-          "digest": "sha256:199cf1676e7dae3e2a85cd04d8c8225a3b35cc0d2120d8d73203cd8024a12ff9",
-          "size": 3712
+          "digest": "sha256:fa2a03308aee4b9b19a0d47d111512cfd57c0dd243230c1033824de10b1dc214",
+          "size": 5747
         }
       ],
       "assetLatest": [
         {
-          "tag": "v2.67",
-          "publishedAt": "2026-10-08T19:02:30Z",
-          "name": "LGA_ToolPack_v2.67.zip",
-          "digest": "sha256:8957855904c4cc8d5e5420fecd2fd9783603b48ff752cefdda66a736f611f328",
-          "size": 5698325
+          "tag": "v2.68",
+          "publishedAt": "2026-12-28T18:36:50Z",
+          "name": "LGA_ToolPack_v2.68.zip",
+          "digest": "sha256:5ef7d924c5917323a7c934ac4e2d9b8b2fd1d3d8443be6f0ce035212f6d794b7",
+          "size": 5735453
         },
         {
-          "tag": "v2.67",
-          "publishedAt": "2026-10-08T19:02:30Z",
+          "tag": "v2.68",
+          "publishedAt": "2026-12-28T18:36:50Z",
           "name": "whats_new.json",
-          "digest": "sha256:199cf1676e7dae3e2a85cd04d8c8225a3b35cc0d2120d8d73203cd8024a12ff9",
-          "size": 3712
+          "digest": "sha256:fa2a03308aee4b9b19a0d47d111512cfd57c0dd243230c1033824de10b1dc214",
+          "size": 5747
         }
       ]
     },
