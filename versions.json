@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-28T03:30:30Z",
-  "generatedAt": "2026-12-28T03:30:30Z",
+  "checkedAt": "2026-12-28T14:34:18Z",
+  "generatedAt": "2026-12-28T14:34:18Z",
   "products": {
     "legandrop/LGA_ToolPack-for_Nuke": {
       "tag": "v2.67",
@@ -68,25 +68,36 @@
       ]
     },
     "legandrop/LGA_ToolPack_Layout-for_Nuke": {
-      "tag": "v2.62",
-      "publishedAt": "2026-08-13T15:16:14Z",
+      "tag": "v2.63",
+      "publishedAt": "2026-12-28T14:33:51Z",
       "assets": [
         {
-          "name": "LGA_ToolPack-Layout_v2.62.zip",
-          "digest": "sha256:2a77d336dc38cabb6816bd3085555b36bd13a13fbdb9aa200342d4b3bc2a7e10",
-          "size": 11043174
+          "name": "LGA_ToolPack-Layout_v2.63.zip",
+          "digest": "sha256:9ff3824a83d0d0a87d3581f18c33f81e3ba93449e29dfa1f27ff425eaeb6fde7",
+          "size": 11705837
+        },
+        {
+          "name": "whats_new.json",
+          "digest": "sha256:8f92177f94dd457cfd8f1318f469a46eae4c1fc07a925778053d06bf600afafa",
+          "size": 1564
         }
       ],
       "assetLatest": [
         {
-          "tag": "v2.62",
-          "publishedAt": "2026-08-13T15:16:14Z",
-          "name": "LGA_ToolPack-Layout_v2.62.zip",
-          "digest": "sha256:2a77d336dc38cabb6816bd3085555b36bd13a13fbdb9aa200342d4b3bc2a7e10",
-          "size": 11043174
+          "tag": "v2.63",
+          "publishedAt": "2026-12-28T14:33:51Z",
+          "name": "LGA_ToolPack-Layout_v2.63.zip",
+          "digest": "sha256:9ff3824a83d0d0a87d3581f18c33f81e3ba93449e29dfa1f27ff425eaeb6fde7",
+          "size": 11705837
+        },
+        {
+          "tag": "v2.63",
+          "publishedAt": "2026-12-28T14:33:51Z",
+          "name": "whats_new.json",
+          "digest": "sha256:8f92177f94dd457cfd8f1318f469a46eae4c1fc07a925778053d06bf600afafa",
+          "size": 1564
         }
-      ],
-      "notesMissing": true
+      ]
     },
     "legandrop/LGA_NodePack": {
       "tag": "v1.48",
