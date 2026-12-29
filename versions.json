@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-28T23:05:29Z",
-  "generatedAt": "2026-12-28T23:05:29Z",
+  "checkedAt": "2026-12-29T09:58:31Z",
+  "generatedAt": "2026-12-29T09:58:31Z",
   "products": {
     "legandrop/LGA_ToolPack-for_Nuke": {
       "tag": "v2.68",
@@ -121,23 +121,23 @@
       "notesMissing": true
     },
     "legandrop/LGA_HeiroTools": {
-      "tag": "v4.035",
-      "publishedAt": "2026-12-23T23:05:01Z",
+      "tag": "v4.036",
+      "publishedAt": "2026-12-29T09:57:51Z",
       "assets": [
         {
-          "name": "LGA_HieroTools_v4.035_client.zip",
-          "digest": "sha256:bdb0fb547e3de484e6d45a3de12f95c2729e15d3cdef4a93007356c25b5c7bfd",
-          "size": 39382251
+          "name": "LGA_HieroTools_v4.036_client.zip",
+          "digest": "sha256:cc552c30cd597a09b92bedf0c01a8c778440e7dd54e4525f4164e1091c125b06",
+          "size": 38614548
         },
         {
-          "name": "LGA_HieroTools_v4.035_studio.zip",
-          "digest": "sha256:08e4ce2d5a2803acbc1912f98bf668528a460ed7ebef4b87ad2de542aa78d52a",
-          "size": 39381981
+          "name": "LGA_HieroTools_v4.036_studio.zip",
+          "digest": "sha256:3101815f1d75c5666ae2f3e6b9b3bf7cc120658a25cfd5a1744f362134c3a1b4",
+          "size": 38614314
         },
         {
           "name": "whats_new.json",
-          "digest": "sha256:c99e6aded4effc8a6773ca21f42bf7e6580cd3fd3477c4a801c27c85409a8036",
-          "size": 45471
+          "digest": "sha256:04c39c28563c8f6c388117e526b70033605f7d7727e99bcf88a89580b3528ea5",
+          "size": 47507
         }
       ],
       "assetLatest": [
@@ -163,25 +163,25 @@
           "size": 457175747
         },
         {
-          "tag": "v4.035",
-          "publishedAt": "2026-12-23T23:05:01Z",
-          "name": "LGA_HieroTools_v4.035_client.zip",
-          "digest": "sha256:bdb0fb547e3de484e6d45a3de12f95c2729e15d3cdef4a93007356c25b5c7bfd",
-          "size": 39382251
+          "tag": "v4.036",
+          "publishedAt": "2026-12-29T09:57:51Z",
+          "name": "LGA_HieroTools_v4.036_client.zip",
+          "digest": "sha256:cc552c30cd597a09b92bedf0c01a8c778440e7dd54e4525f4164e1091c125b06",
+          "size": 38614548
         },
         {
-          "tag": "v4.035",
-          "publishedAt": "2026-12-23T23:05:01Z",
-          "name": "LGA_HieroTools_v4.035_studio.zip",
-          "digest": "sha256:08e4ce2d5a2803acbc1912f98bf668528a460ed7ebef4b87ad2de542aa78d52a",
-          "size": 39381981
+          "tag": "v4.036",
+          "publishedAt": "2026-12-29T09:57:51Z",
+          "name": "LGA_HieroTools_v4.036_studio.zip",
+          "digest": "sha256:3101815f1d75c5666ae2f3e6b9b3bf7cc120658a25cfd5a1744f362134c3a1b4",
+          "size": 38614314
         },
         {
-          "tag": "v4.035",
-          "publishedAt": "2026-12-23T23:05:01Z",
+          "tag": "v4.036",
+          "publishedAt": "2026-12-29T09:57:51Z",
           "name": "whats_new.json",
-          "digest": "sha256:c99e6aded4effc8a6773ca21f42bf7e6580cd3fd3477c4a801c27c85409a8036",
-          "size": 45471
+          "digest": "sha256:04c39c28563c8f6c388117e526b70033605f7d7727e99bcf88a89580b3528ea5",
+          "size": 47507
         }
       ]
     },
