@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-29T21:10:31Z",
-  "generatedAt": "2026-12-29T21:10:31Z",
+  "checkedAt": "2026-12-29T23:02:07Z",
+  "generatedAt": "2026-12-29T23:02:07Z",
   "products": {
     "legandrop/LGA_ToolPack-for_Nuke": {
       "tag": "v2.68",
@@ -295,42 +295,32 @@
       ]
     },
     "legandrop/LGA_FileManager_Release": {
-      "tag": "v1.07",
-      "publishedAt": "2026-12-29T15:23:37Z",
+      "tag": "v1.08",
+      "publishedAt": "2026-12-29T23:01:36Z",
       "assets": [
         {
-          "name": "FileManagerS3Client_Setup_v1.07.exe",
-          "digest": "sha256:1d9081e923ac1d69f90e7246d38d5770c13020de86f23456967c12479a84302b",
-          "size": 59525101
+          "name": "FileManagerS3Client_Setup_v1.08.exe",
+          "digest": "sha256:5cc8270fe6c3286f79da76369e9a5ad246a278d550cae4d05c137697b88974f3",
+          "size": 59528575
         },
         {
-          "name": "FileManagerS3_Setup_v1.07.exe",
-          "digest": "sha256:e821b6737f9e16c3b07f50df05cf6204f47c51c61bd46dc85ece95be7cfb5a20",
-          "size": 59524742
-        },
-        {
-          "name": "LGA_FileManager_S3_Mac_v1.07.zip",
-          "digest": "sha256:b5a29adbe57f440de54f4bf08251c0fa24df9916a1a3ae319d31f04fb27cdd1b",
-          "size": 182215023
-        },
-        {
-          "name": "LGA_FileManager_S3_v1.07.dmg",
-          "digest": "sha256:ef759ef15b1993abfa1de3aba66fa623fc48e9ce4775dc832226b11deca56209",
-          "size": 163806210
+          "name": "FileManagerS3_Setup_v1.08.exe",
+          "digest": "sha256:a744302a4794f8674ac6babc5d4b8560af3ec996c0d6aeaf067960c63ceeca32",
+          "size": 59526767
         },
         {
           "name": "whats_new.json",
-          "digest": "sha256:10e690b8a84001a729168d7968494126f4ea228ae6606d0ce79858069c6ec36d",
-          "size": 25880
+          "digest": "sha256:95408893cce0a73e7a4c8ef7d31ae3457983bd7521e5911ba753a3b13759afe5",
+          "size": 26495
         }
       ],
       "assetLatest": [
         {
-          "tag": "v1.07",
-          "publishedAt": "2026-12-29T15:23:37Z",
-          "name": "FileManagerS3Client_Setup_v1.07.exe",
-          "digest": "sha256:1d9081e923ac1d69f90e7246d38d5770c13020de86f23456967c12479a84302b",
-          "size": 59525101
+          "tag": "v1.08",
+          "publishedAt": "2026-12-29T23:01:36Z",
+          "name": "FileManagerS3Client_Setup_v1.08.exe",
+          "digest": "sha256:5cc8270fe6c3286f79da76369e9a5ad246a278d550cae4d05c137697b88974f3",
+          "size": 59528575
         },
         {
           "tag": "v0.902",
@@ -347,11 +337,11 @@
           "size": 270275920
         },
         {
-          "tag": "v1.07",
-          "publishedAt": "2026-12-29T15:23:37Z",
-          "name": "FileManagerS3_Setup_v1.07.exe",
-          "digest": "sha256:e821b6737f9e16c3b07f50df05cf6204f47c51c61bd46dc85ece95be7cfb5a20",
-          "size": 59524742
+          "tag": "v1.08",
+          "publishedAt": "2026-12-29T23:01:36Z",
+          "name": "FileManagerS3_Setup_v1.08.exe",
+          "digest": "sha256:a744302a4794f8674ac6babc5d4b8560af3ec996c0d6aeaf067960c63ceeca32",
+          "size": 59526767
         },
         {
           "tag": "v0.902",
@@ -410,11 +400,11 @@
           "size": 163806210
         },
         {
-          "tag": "v1.07",
-          "publishedAt": "2026-12-29T15:23:37Z",
+          "tag": "v1.08",
+          "publishedAt": "2026-12-29T23:01:36Z",
           "name": "whats_new.json",
-          "digest": "sha256:10e690b8a84001a729168d7968494126f4ea228ae6606d0ce79858069c6ec36d",
-          "size": 25880
+          "digest": "sha256:95408893cce0a73e7a4c8ef7d31ae3457983bd7521e5911ba753a3b13759afe5",
+          "size": 26495
         }
       ]
     },
